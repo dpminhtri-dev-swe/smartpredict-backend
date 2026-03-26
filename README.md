@@ -1,13 +1,17 @@
 <div align="center">
-  <img src="https://via.placeholder.com/1000x300/1e293b/10b981?text=+NODE.JS+BACKEND+CORE+API+SERVER+" alt="Backend Banner" style="border-radius: 10px; width: 100%;" />
 
-  <br />
-  <br />
 
   <h1>⚙️ LÕI API SERVER - HỆ THỐNG ATS (NODE.JS) </h1>
 
   <p align="center">
     <strong>Trái tim điều phối toàn bộ nghiệp vụ ứng tuyển, parse dữ liệu CV, quản lý bài test bảo mật và kết nối đa nền tảng (AI Engine, WebRTC).</strong>
+  </p>
+
+  <p align="center">
+    <b>🔗 Hệ Sinh Thái Dự Án (Ecosystem links):</b><br/>
+    <a href="https://github.com/dpminhtri-dev-swe/smartpredict-frontend">🌐 Frontend (React.js)</a> &nbsp;|&nbsp;
+    <a href="https://github.com/dpminhtri-dev-swe/smartpredict-backend">⚙️ Backend (Node.js)</a> &nbsp;|&nbsp;
+    <a href="https://github.com/dpminhtri-dev-swe/smartpredict-python-training">🧠 AI/ML Engine (Python)</a>
   </p>
 
   <p align="center">
